@@ -1,0 +1,12 @@
+.section { display: grid; grid-template-columns: minmax(0, 520px) 1fr; align-items: center; gap: clamp(48px, 7vw, 96px); padding: var(--section-y) var(--pad); }
+.photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
+.content { display: grid; gap: 32px; }
+.title { font-size: clamp(52px, 5.8vw, 84px); }
+.text { max-width: 52ch; font-size: 18px; line-height: 1.6; opacity: 0.75; }
+.people li { display: grid; gap: 6px; padding-top: 24px; margin-top: 24px; border-top: 1px solid rgb(184 146 90 / 0.45); }
+.people .display { font-size: 40px; }
+.role { font-size: 15px; font-weight: 500; color: var(--brass); }
+
+@media (max-width: 900px) {
+  .section { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,14 @@
+.section { display: grid; gap: 56px; padding: var(--section-y) var(--pad); }
+.quote { max-width: 24ch; font-size: clamp(36px, 4.2vw, 60px); line-height: 1.1; }
+.author { display: grid; gap: 4px; margin-top: 32px; font-size: 15px; }
+.author strong { font-size: 17px; font-weight: 600; }
+.author span { opacity: 0.6; }
+.cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.cases li { display: grid; align-content: start; gap: 14px; padding: 32px; border-radius: 4px; background: var(--stone); }
+.cases .display { font-size: 34px; }
+.area { font-size: 14px; font-weight: 500; color: var(--brass); }
+.text { opacity: 0.72; }
+
+@media (max-width: 900px) {
+  .cases { grid-template-columns: 1fr; }
+}
