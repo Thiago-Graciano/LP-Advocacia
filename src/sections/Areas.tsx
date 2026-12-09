@@ -20,8 +20,11 @@ export function Areas() {
                 <span className={s.text}>{a.text}</span>
                 <span className={s.arrow} aria-hidden="true">↗</span>
               </button>
-              <div id={`area-${i}`} className={s.topics} hidden={!isOpen}>
-                {a.topics.map((t) => <span key={t}>{t}</span>)}
+              {/* Mesma técnica do FAQ: a altura anima de 0fr a 1fr. */}
+              <div id={`area-${i}`} className={s.panel} inert={!isOpen}>
+                <div className={s.topics}>
+                  {a.topics.map((t) => <span key={t}>{t}</span>)}
+                </div>
               </div>
             </li>
           )
