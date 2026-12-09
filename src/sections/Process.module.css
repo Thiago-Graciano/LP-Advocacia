@@ -1,0 +1,13 @@
+.section { padding: var(--section-y) var(--pad); background: var(--stone); }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.steps li { display: grid; align-content: start; gap: 14px; padding-top: 28px; border-top: 1px solid rgb(20 26 23 / 0.2); }
+.num { font-size: 64px; color: var(--brass); }
+.title { font-size: 20px; font-weight: 600; }
+.text { opacity: 0.72; }
+
+@media (max-width: 900px) {
+  .steps { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 520px) {
+  .steps { grid-template-columns: 1fr; }
+}
